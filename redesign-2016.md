@@ -24,3 +24,8 @@ https://heerdebeer.org/Software/markdown/paru/#specify-pandoc-options-in-a-markd
   where the middle part is basic pandoc with filters. Pandocomatic adds the pre- and postprocessors parts. But in the end it is one stream of an input file filtering through all kinds of processors into an output file. For a directory, this process is execute for each file and sub directory (if so configured, of coure).
 - In line with do-pandoc.rb, it would be great to have configuration inside pandoc markdown files, as well as in pandocomatic.yaml files in directories. 
 
+## Technical matters
+
+- Create tests for everything so pandocomatic is easier to maintain
+- Build on [paru](https://heerdebeer.org/Software/markdown/paru/), I didn't build it for nothing :-)
+- Support pandoc 1.18 and later. Pandocomatic is still alpha software, so do not worry about breaking API. Then again, if backwards compatibility is possible, go for it.
