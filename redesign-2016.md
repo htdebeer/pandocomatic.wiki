@@ -15,8 +15,7 @@ https://heerdebeer.org/Software/markdown/paru/#specify-pandoc-options-in-a-markd
 
 # Current ideas on potential solutions
 
-- Use subcommands with pandocomatic (à la git, apt, and the like) so that a user has more of a conversation with pandocomatic detailing specifics. A help subcommand could work for discoverability. You could have separate subcommands to run "do-pandoc.rb" on a file or generate a static site of a directory tree. There could be a command to deploy. One to configure or set-up a new pandocomatic file or tree. Some to manage assets. But in the end it is all about *automatic the use of pandoc*.
-- Have an interactive mode of sorts asking for confirmation and offering possible suggestions for improvements. With a "quiet" flag this could be suppressed.
+
 - Keep it simple: given a configuration pandocomatic does
 
         input-file | preprocessor_0 | ... | preprocessor_N | pandoc -> json | filter_0 | ... | filter_N | pandoc -> output | postprocessor_0 | ... postprocessor_N | output-file
