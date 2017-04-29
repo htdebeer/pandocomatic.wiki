@@ -1,4 +1,4 @@
-**This page is outdated: the redesign resulted in the release of the 0.1.* series.**
+**This page is outdated: the redesign resulted in the release of the 0.1.x series.**
 
 After having used pandocomatic for about a year and a half, I have found some issues. I think it is time for a redesign and I will construct my ideas here.
 
