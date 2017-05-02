@@ -6,7 +6,7 @@ There are currently 3 enhancement requests tagged with V0.2:
 
 This is very simple, in that having scripts which accepts arguments and run before the preprocessor (preflight) and after the postprocessor (postflight). These scripts can move files, set things up or clean up a pandocomatic run.
 
-Considerations:
+### Considerations
 
 - should the preflight/postflight be part of a template or part of a file conversion (which might use a template)? 
 - should the dir converter also have a preflight/postflight options defined in the `pandocomatic.yaml` configuration files in a directory? So one can create a directory to store, say, generated images in if there are any generated when converting the files in the directory.
@@ -48,7 +48,7 @@ templates:
 
 This would be a nice way to manage templates, reusing a base set of settings then changing just what is needed. 
 
-Considerations:
+### Considerations
 
 - Try to align creating and using templates with respect to properties. Maybe introduce properties `create-template` and `use-template`, for respectively specifying templates in a configuration file and using templates in a markdown file. This would mean that the name of the template is not its key anymore, but a separate property.
 
