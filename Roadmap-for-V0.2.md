@@ -6,6 +6,11 @@ There are currently 3 enhancement requests tagged with V0.2:
 
 This is very simple, in that having scripts which accepts arguments and run before the preprocessor (preflight) and after the postprocessor (postflight). These scripts can move files, set things up or clean up a pandocomatic run.
 
+Considerations:
+
+- should the preflight/postflight be part of a template or part of a file conversion (which might use a template)? 
+- should the dir converter also have a preflight/postflight options defined in the `pandocomatic.yaml` configuration files in a directory? So one can create a directory to store, say, generated images in if there are any generated when converting the files in the directory.
+
 ### Implementation details: ###
 
 ## [Better Metadata management?](https://github.com/htdebeer/pandocomatic/issues/16) ##
@@ -42,5 +47,28 @@ templates:
 ```
 
 This would be a nice way to manage templates, reusing a base set of settings then changing just what is needed. 
+
+Considerations:
+
+- Try to align creating and using templates with respect to properties. Maybe introduce properties `create-template` and `use-template`, for respectively specifying templates in a configuration file and using templates in a markdown file. This would mean that the name of the template is not its key anymore, but a separate property.
+
+  For example:
+  
+  ```
+  create-template:
+    name: blog
+    parent: web
+    preflight: [...]
+    preprocessors: [...]
+    pandoc: [...]
+    postprocessors: [...]
+    postflight: [...]
+  ```
+  This would mean that some properties, such as `parent` are only available in the `create-template` objects.
+- Currently, templates build on parent templates by adding to what's already there. How can we remove something from a template? Say, I have the option "toc" defined in my "web" template, but in my "blog" I do not want it. I could create a "webbase" template that does not have a "toc" and use that to base both "web" and "blog" on, but then I probably have to repeat myself quite often.
+
+
+    
+   
 
 ### Implementation details: ###
