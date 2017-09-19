@@ -1,5 +1,7 @@
 # Roadmap for Pandocomatic V0.2 #
 
+UPDATE: all enhancement requests tagged for V0.2 are now implemented!
+
 There are currently 3 enhancement requests tagged with V0.2:
 
 ## [Preflight + Postflight Script System](https://github.com/htdebeer/pandocomatic/issues/18) ##
