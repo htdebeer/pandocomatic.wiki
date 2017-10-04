@@ -1,6 +1,6 @@
 # Roadmap for Pandocomatic V0.2 #
 
-UPDATE: all enhancement requests tagged for V0.2 are now implemented!
+UPDATE: all enhancement requests tagged for V0.2 are now implemented! For new ideas, please see [the page for version 0.3](https://github.com/htdebeer/pandocomatic/wiki/Roadmap-for-V0.3)
 
 There are currently 3 enhancement requests tagged with V0.2:
 
